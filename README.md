@@ -1,2 +1,2 @@
 # CARELINK-MVP
-this project focus o build a prototype of a idea carelink
+this project focus on building a prototype of a idea  the "carelink"
