@@ -1,5 +1,4 @@
 # CARELINK-MVP
-<<<<<<< HEAD
 this project focus o build a prototype of a idea carelink
 # Day 1 Practice
 ```
@@ -24,4 +23,4 @@ void main() {
 ```
 =======
 this project focus on building a prototype of a idea  the "carelink"
->>>>>>> 41c288d81810885d30987aff65d21f36faafed88
+
