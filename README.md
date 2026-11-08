@@ -1,25 +1,7 @@
-# CARELINK-MVP
-this project focus o build a prototype of a idea carelink
-# Day 1 Practice
-```
-String? heartRateClassification(double heartRate) {
-  if (heartRate >= 0 && heartRate < 60) {
-    return "low";
-  } else if (heartRate >= 60 && heartRate <= 100) {
-    return "normal";
-  } else if (heartRate > 100 && heartRate <= 300) {
-    return "high";
-  } else {
-    return null;
-  }
-}
+# CareLink MVP
+A prototype of a three-way elder safety network. When a senior
+falls, the family, a doctor and a responder are alerted at once,
+and a response status comes back to the family.
 
-void main() {
-  List<double> values = [40, 20, 50, 22.2, 80, 8, 80.25, -85, 856, 142, 59,60,101,100];
-  for (double item in values) {
-    print("$item : ${heartRateClassification(item) ?? "invalid"}");
-  }
-}
-```
-this project focus on building a prototype of a idea  the "carelink"
-
+Status: learning and building in public. Prototype only, not a
+medical or emergency device.
