@@ -2,7 +2,7 @@
 
 A prototype of a three-way elder safety network. When a senior falls, the family and a responder are alerted at once, and the response status comes back to the family. Built for INNOVATE INDIA Hackathon 2026, Round 2.
 
-- Live demo: [LIVE_LINK]
+- Live demo: https://carelink-72404.web.app/
 - Demo video: [VIDEO_LINK]
 - Android app (APK): [APK_LINK]
 
@@ -73,4 +73,4 @@ Thresholds used: impact above [X] m/s², then stillness for [Y] seconds.
 
 ## Author
 
-[M.K. JEEVITH], first-year AIML student, Saveetha Engineering College.
+M.K. JEEVITH, first-year AIML student, Saveetha Engineering College.
