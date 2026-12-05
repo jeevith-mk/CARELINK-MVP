@@ -4,7 +4,7 @@ A prototype of a three-way elder safety network. When a senior falls, the family
 
 - Live demo: https://carelink-72404.web.app/
 - Demo video: [VIDEO_LINK]
-- Android app (APK): [APK_LINK]
+- Android app (APK): [text](../Downloads/CARELINK/CARELINK.apk)
 
 > Prototype only. This is not a medical or emergency device. Do not rely on it for real emergencies.
 
