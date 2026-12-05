@@ -30,7 +30,7 @@ fall rule + 10 s cancel      (alert + live data)      Dispatched / Arrived goes 
 
 | Real | Simulated or not included |
 |---|---|
-| Phone sensor data (accelerometer, steps, GPS) | Responder and Doctor are other phones or browser tabs, not real clinicians |
+| Phone sensor data (accelerometer, steps, GPS, GYROSCOPE) | Responder and Doctor are other phones or browser tabs, not real clinicians |
 | Fall detection rule running on the phone | Heart rate is not measured (a phone has no heart-rate sensor) |
 | Cloud alert and live status | Detection works only while the app is open and the screen is on |
 | Alarm and vibration on the Family phone | Database rules are open and there is no sign-in, so chats are not truly private |
@@ -40,23 +40,31 @@ fall rule + 10 s cancel      (alert + live data)      Dispatched / Arrived goes 
 MIT App Inventor (Android app), Firebase Realtime Database (REST and JSON), Firebase Hosting, HTML, CSS and JavaScript (web dashboard), OpenStreetMap embed.
 
 ## Fall detection results (my own tests)
+### Done in (Poco M7 5G and Samsung Galaxy M56 5G D77E)
 
 Tested with a phone in a thick case dropped onto pillows from low height. No person was ever made to fall.
 
 | Activity | Trials | Alert triggered | Notes |
 |---|---|---|---|
-| Soft drop, then left still | [N] | [N] | |
-| Walking while carrying the phone | [N] | [N] | False alarms |
-| Tapping the phone on a table | [N] | [N] | False alarms |
-| Sitting down quickly | [N] | [N] | False alarms |
+| Soft drop, then left still | 10 | NO |NO FALSE ALARM |
+| Walking while carrying the phone | 10 | NO | NO FLASE ALARM |
+| Tapping the phone on a table | 10 | NO | NO FLASE ALARM |
+| Sitting down quickly | 10 | NO | NO FLASE ALARM |
+| Rotating quickly | 10 | TRIGGERED 4 TIMES | TRIGGER ALARM FOR UNREAL ROTATION |
+| Spining the phone(low) | 10 | TRIGGERED 3 TIMES | FALSE ALARM DETECTED |
+| Spining the phone(high) | 10 | TRIGGERED 9 TIMES | MOSTLY ACCURATE |
 
-Thresholds used: impact above [X] m/s², then stillness for [Y] seconds.
+
+Thresholds used: impact above [25-30] m/s², then stillness for [10] seconds.
+Since this is a prototype low accurate sensors are used just for reading purpose,for developed model high end sensors can be used for accurate result
+This prototype primally focuse on three way one-on-one connection[senior-(doctor,family),doctor-(senior,family),family-(doctor,senior)]additionally a responder via realtime cloud database
 
 ## Try it
 
 1. Open the live demo, choose a role, and keep the room code `demo`.
 2. Or install the APK on Android (allow installs from unknown sources), enter the same room code, and choose Senior on one phone and Family on another.
 3. Press Simulate fall on the Senior page, or drop the phone onto a pillow.
+4. Try dropping the phone to trigger real time stimuli alert 
 
 ## Limitations
 
