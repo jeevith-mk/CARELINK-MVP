@@ -3,7 +3,7 @@
 A prototype of a three-way elder safety network. When a senior falls, the family and a responder are alerted at once, and the response status comes back to the family. Built for INNOVATE INDIA Hackathon 2026, Round 2.
 
 - Live demo: https://carelink-72404.web.app/
-- Demo video: [VIDEO_LINK]
+- Demo video: https://youtu.be/977jc3QRxUg
 - Android app (APK): https://github.com/jeevith-mk/CARELINK-MVP/releases/tag/CARELINK
 
 > Prototype only. This is not a medical or emergency device. Do not rely on it for real emergencies.
